@@ -47,7 +47,7 @@ export default function GitHubContributions() {
       try {
         const res = await fetch("/api/github/contributions");
         if (res.ok) {
-          const data = await res.json();
+          const data = (await res.json()) as { contributions?: GitHubContribution[] };
           if (isMounted && Array.isArray(data.contributions)) {
             setContributions(data.contributions);
           }

@@ -83,7 +83,7 @@ export async function GET() {
     );
 
     if (searchRes.ok) {
-      const searchData = await searchRes.json();
+      const searchData = (await searchRes.json()) as { items?: unknown[] };
       if (Array.isArray(searchData.items) && searchData.items.length > 0) {
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         const contributions: GitHubContribution[] = searchData.items.map((item: any) => ({
