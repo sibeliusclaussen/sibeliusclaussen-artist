@@ -149,8 +149,11 @@ export default function HomePage() {
             {/* ─── CLIENT & PARTNER LOGOS ─────────────────────────────── */}
             <CompanyLogos />
 
+            {/* ─── SELF-INITIATED PRODUCTS & PROTOTYPING ──────────────── */}
+            <AIExplorations />
+
             {/* ─── CASES SECTION ──────────────────────────────────────── */}
-            <section className="w-full py-16 md:py-24">
+            <section className="w-full border-t border-gray-100 py-20 md:py-28">
               <div className="max-w-6xl mx-auto px-6 sm:px-8 md:px-12">
                 <div className="max-w-2xl mb-14 md:mb-16">
                   <h2 className="text-3xl sm:text-4xl font-semibold leading-tight tracking-tight">
@@ -166,9 +169,6 @@ export default function HomePage() {
                 </div>
               </div>
             </section>
-
-            {/* ─── SELF-INITIATED PRODUCTS & PROTOTYPING ──────────────── */}
-            <AIExplorations />
 
             {/* ─── TESTIMONIALS ───────────────────────────────────────── */}
             <TestimonialsSection />

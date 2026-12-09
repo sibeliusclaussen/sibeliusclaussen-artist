@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "nodejs";
-export const alt = "Sibelius Claussen · Principal & Senior Product Designer";
+export const alt = "Sibelius Claussen · Design Engineer & Principal Product Designer";
 export const size = {
   width: 1200,
   height: 630,
@@ -98,7 +98,7 @@ export default async function Image() {
               letterSpacing: "0.08em",
             }}
           >
-            <span>Principal & Senior Product Designer</span>
+            <span>Design Engineer & Principal Product Designer</span>
             <span style={{ color: "#cbd5e1" }}>·</span>
             <span>14+ anos</span>
             <span style={{ color: "#cbd5e1" }}>·</span>

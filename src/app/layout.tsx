@@ -20,11 +20,11 @@ const inconsolata = Inconsolata({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sibeliusclaussen.com.br"),
-  title: "Sibelius Claussen · Principal & Senior Product Designer",
+  title: "Sibelius Claussen · Design Engineer & Principal Product Designer",
   description:
     "14+ years designing digital products from discovery to shipped code across SaaS, Fintech, B2B, and Marketplaces.",
   openGraph: {
-    title: "Sibelius Claussen · Principal & Senior Product Designer",
+    title: "Sibelius Claussen · Design Engineer & Principal Product Designer",
     description:
       "14+ years designing digital products from discovery to shipped code across SaaS, Fintech, B2B, and Marketplaces.",
     url: "https://sibeliusclaussen.com.br",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sibelius Claussen · Principal & Senior Product Designer",
+    title: "Sibelius Claussen · Design Engineer & Principal Product Designer",
     description:
       "14+ years designing digital products from discovery to shipped code across SaaS, Fintech, B2B, and Marketplaces.",
   },
