@@ -31,7 +31,7 @@ export default function AIExplorations() {
                   href={item.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block relative w-full aspect-[4/3] bg-gray-100 overflow-hidden"
+                  className="block relative w-full aspect-[16/10] bg-gray-100 overflow-hidden"
                 >
                   <Image
                     src={item.image}
@@ -42,7 +42,7 @@ export default function AIExplorations() {
                   />
                 </a>
               ) : (
-                <div className="relative w-full aspect-[4/3] bg-gray-100 overflow-hidden">
+                <div className="relative w-full aspect-[16/10] bg-gray-100 overflow-hidden">
                   <Image
                     src={item.image}
                     alt={item.title}

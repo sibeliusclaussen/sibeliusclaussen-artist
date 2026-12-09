@@ -1158,6 +1158,26 @@ const CASE_STUDIES_BY_LOCALE: Record<Locale, CaseStudy[]> = {
 const INITIATIVES_BY_LOCALE: Record<Locale, AIExploration[]> = {
   pt: [
     {
+      slug: "airbook",
+      title: "Airbook",
+      tools: ["Motor de Reservas", "Sync Airbnb & Booking", "Pix", "SaaS"],
+      category: "Iniciativa Autoral · Hospitalidade",
+      description:
+        "Motor de reservas diretas e gestão modular para pousadas, chalés e hospedagens independentes: site próprio, agenda sincronizada com Airbnb e Booking e Pix com 0% de comissão.",
+      image: "/images/cases/init-airbook.png",
+      link: "https://www.airbook.com.br/",
+    },
+    {
+      slug: "aba",
+      title: "ABA Carteira",
+      tools: ["E-commerce", "3D Interativo", "Pix", "D2C"],
+      category: "Iniciativa Autoral · E-commerce",
+      description:
+        "Marca e loja própria de carteiras minimalistas em origami (4 mm, 18 g), laváveis e que não rasgam, com estampas de artistas independentes e vitrine 3D interativa.",
+      image: "/images/cases/init-aba.png",
+      link: "https://aba.com.vc/",
+    },
+    {
       slug: "mapa-cultural",
       title: "CultureMap · Mapa Cultural",
       tools: ["Next.js", "Leaflet", "Geolocalização", "Civic Tech"],
@@ -1200,6 +1220,26 @@ const INITIATIVES_BY_LOCALE: Record<Locale, AIExploration[]> = {
   ],
   en: [
     {
+      slug: "airbook",
+      title: "Airbook",
+      tools: ["Booking Engine", "Airbnb & Booking Sync", "Pix", "SaaS"],
+      category: "Authorial Initiative · Hospitality",
+      description:
+        "Direct-booking engine and modular management platform for inns, chalets, and independent stays: own website, calendar synced with Airbnb and Booking, and Pix payouts with 0% commission.",
+      image: "/images/cases/init-airbook.png",
+      link: "https://www.airbook.com.br/",
+    },
+    {
+      slug: "aba",
+      title: "ABA Wallet",
+      tools: ["E-commerce", "Interactive 3D", "Pix", "D2C"],
+      category: "Authorial Initiative · E-commerce",
+      description:
+        "Brand and online store for ultra-thin origami wallets (4 mm, 18 g) that are washable and tear-resistant, featuring prints by independent artists and an interactive 3D showcase.",
+      image: "/images/cases/init-aba.png",
+      link: "https://aba.com.vc/",
+    },
+    {
       slug: "mapa-cultural",
       title: "CultureMap · Cultural Map",
       tools: ["Next.js", "Leaflet", "Geolocation", "Civic Tech"],
@@ -1241,6 +1281,26 @@ const INITIATIVES_BY_LOCALE: Record<Locale, AIExploration[]> = {
     },
   ],
   es: [
+    {
+      slug: "airbook",
+      title: "Airbook",
+      tools: ["Motor de Reservas", "Sync Airbnb & Booking", "Pix", "SaaS"],
+      category: "Iniciativa Propia · Hospitalidad",
+      description:
+        "Motor de reservas directas y gestión modular para posadas, chalés y alojamientos independientes: sitio propio, calendario sincronizado con Airbnb y Booking y cobros por Pix con 0% de comisión.",
+      image: "/images/cases/init-airbook.png",
+      link: "https://www.airbook.com.br/",
+    },
+    {
+      slug: "aba",
+      title: "ABA Cartera",
+      tools: ["E-commerce", "3D Interactivo", "Pix", "D2C"],
+      category: "Iniciativa Propia · E-commerce",
+      description:
+        "Marca y tienda propia de carteras minimalistas en origami (4 mm, 18 g), lavables y que no se rompen, con estampados de artistas independientes y vitrina 3D interactiva.",
+      image: "/images/cases/init-aba.png",
+      link: "https://aba.com.vc/",
+    },
     {
       slug: "mapa-cultural",
       title: "CultureMap · Mapa Cultural",
